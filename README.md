@@ -1,16 +1,22 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Pizzeria Mamma Mia
+Descripción
+Pizzeria Mamma Mia es una aplicación web interactiva para un restaurante de pizzas, desarrollada con tecnologías modernas de frontend. La aplicación permite a los usuarios explorar el menú de pizzas disponibles, visualizar detalles como ingredientes y precios, y gestionar su cuenta mediante formularios de registro y login.
 
-Currently, two official plugins are available:
+Tecnologías Utilizadas
+React 19: Framework de JavaScript para la construcción de interfaces de usuario dinámicas y reutilizables.
+Vite: Herramienta de desarrollo rápida y moderna para proyectos web, que proporciona un servidor de desarrollo con recarga en caliente (HMR).
+Bootstrap 5: Framework CSS para el diseño responsivo y componentes de interfaz de usuario estilizados.
+ESLint: Herramienta de linting para mantener la calidad del código JavaScript/React.
+Características Destacadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Menú Interactivo: Visualización de pizzas con tarjetas que incluyen nombre, precio, ingredientes y imagen.
+Formularios de Registro y Login:
+Registro: Formulario completo con validación de email, contraseña y confirmación de contraseña.
+Login: Formulario de autenticación con validación de credenciales.
+Ambos formularios incluyen manejo de errores en tiempo real y mensajes de éxito.
+Navegación Fluida: Barra de navegación que permite cambiar entre las secciones de inicio, registro y login.
+Diseño Responsivo: Interfaz adaptada para dispositivos móviles y de escritorio utilizando Bootstrap.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
