@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
-import Register from './components/Register';
-import Login from './components/Login';
+// import Register from './components/Register';
+// import Login from './components/Login';
 import Footer from './components/Footer';
 
 function App() {
@@ -17,16 +17,12 @@ function App() {
             <Home />
           </section>
         )}
-        {activeSection === 'register' && (
-          <section id="register" className="mt-5">
-            <Register />
-          </section>
-        )}
-        {activeSection === 'login' && (
-          <section id="login" className="mt-5">
-            <Login />
-          </section>
-        )}
+        {/* <section id="register" className="mt-5">
+          <Register />
+        </section> */}
+        {/* <section id="login" className="mt-5">
+          <Login />
+        </section> */}
       </main>
       <Footer />
     </div>
