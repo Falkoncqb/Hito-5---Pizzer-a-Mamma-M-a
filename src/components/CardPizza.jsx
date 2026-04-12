@@ -7,9 +7,13 @@ const CardPizza = ({ name, price, ingredients, img }) => {
       <div className="card-body text-center">
         <h4 className="card-title fw-light text-start pb-3 border-bottom">Pizza {name}</h4>
         <p className="card-text text-muted mb-0 mt-3">Ingredientes:</p>
-        <p className="card-text fw-light">
-          🍕 {ingredients.join(', ')}
-        </p>
+        <ul className="list-unstyled fw-light">
+          {ingredients.map((ingredient, index) => (
+            <li key={index} className="text-capitalize text-center">
+              🍕 {ingredient}
+            </li>
+          ))}
+        </ul>
       </div>
       <ul className="list-group list-group-flush text-center">
         <li className="list-group-item fs-4 fw-bold text-muted border-0">

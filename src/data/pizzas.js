@@ -46,3 +46,18 @@ export const pizzas = [
     img: pizzaPepperoni,
   },
 ];
+
+export const pizzaCart = [
+  {
+    ...pizzas[0],
+    count: 1,
+  },
+  {
+    ...pizzas[1],
+    count: 1,
+  },
+  {
+    ...pizzas[2],
+    count: 1,
+  },
+];
