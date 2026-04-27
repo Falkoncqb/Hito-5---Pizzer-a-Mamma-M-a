@@ -1,33 +1,30 @@
-import React, { useState } from 'react';
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Home from './components/Home';
-import Cart from './components/Cart';
-// import Register from './components/Register';
-// import Login from './components/Login';
+import Home from './pages/Home';
+import Cart from './pages/Cart';
+import Register from './pages/Register';
+import Login from './pages/Login';
+import Pizza from './pages/Pizza';
+import Profile from './pages/Profile';
+import NotFound from './pages/NotFound';
 import Footer from './components/Footer';
 
 function App() {
-  // eslint-disable-next-line no-unused-vars
-  const [activeSection, setActiveSection] = useState('home');
-
   return (
     <div className="d-flex flex-column min-vh-100">
-      <Navbar onNavigate={setActiveSection} />
+      <Navbar />
       <main className="flex-grow-1">
-        {/* {activeSection === 'home' && (
-          <section id="home">
-            <Home />
-          </section>
-        )} */}
-        <section id="cart" className="mt-5">
-          <Cart />
-        </section>
-        {/* <section id="register" className="mt-5">
-          <Register />
-        </section> */}
-        {/* <section id="login" className="mt-5">
-          <Login />
-        </section> */}
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/pizza/p001" element={<Pizza />} />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/404" element={<NotFound />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
       </main>
       <Footer />
     </div>

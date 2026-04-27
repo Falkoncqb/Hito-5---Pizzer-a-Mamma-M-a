@@ -1,6 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
-const Navbar = ({ onNavigate }) => {
+const Navbar = () => {
   const total = 25000; // Valor fijo inicial [cite: 47]
   const token = false; // Simulación de sesión [cite: 48]
 
@@ -9,22 +10,22 @@ const Navbar = ({ onNavigate }) => {
 
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark text-white px-4">
-      <a className="navbar-brand" href="#">Pizzería Mamma Mia!</a>
+      <Link className="navbar-brand" to="/">Pizzería Mamma Mia!</Link>
       <div className="navbar-nav me-auto">
-        <button className="btn btn-sm btn-outline-light border-1 mx-1" onClick={() => onNavigate('home')}>🍕 Home</button>
-        <button className="btn btn-sm btn-outline-light border-1 mx-1" onClick={() => onNavigate('register')}>🔐 Register</button>
-        <button className="btn btn-sm btn-outline-light border-1 mx-1" onClick={() => onNavigate('login')}>🔐 Login</button>
+        <Link className="btn btn-sm btn-outline-light border-1 mx-1" to="/">🍕 Home</Link>
+        <Link className="btn btn-sm btn-outline-light border-1 mx-1" to="/register">🔐 Register</Link>
+        <Link className="btn btn-sm btn-outline-light border-1 mx-1" to="/login">🔐 Login</Link>
         {token && (
           <>
-            <button className="btn btn-sm btn-outline-light border-1 mx-1" onClick={() => onNavigate('profile')}>🔓 Profile</button>
+            <Link className="btn btn-sm btn-outline-light border-1 mx-1" to="/profile">🔓 Profile</Link>
             <button className="btn btn-sm btn-outline-light border-1 mx-1">🔒 Logout</button>
           </>
         )}
       </div>
       <div className="ms-auto">
-        <button className="btn btn-outline-info text-info border-1">
+        <Link className="btn btn-outline-info text-info border-1" to="/cart">
           🛒 Total: ${formatCurrency(total)}
-        </button>
+        </Link>
       </div>
     </nav>
   );
